@@ -1,1 +1,1 @@
-# Pizza-Store-Sales-Analysis-SQL-Power-BI-
+# Pizza-Store-Sales-Analysis-SQL-Power-BI
